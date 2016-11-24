@@ -6,7 +6,7 @@ Welcome to the lid wiki!
 
 6? : 4 para las flechas de teclado, 1 para el click del mouse, 1 para activar/desactivar el laser?
 
-**¿Cómo se distribuyen los botones para facil uso con el pulgar? **
+**¿Cómo se distribuyen los botones para facil uso con el pulgar?**
 
 Ejemplo:
 ![](https://github.com/zrafa/lid/raw/master/wiki-files/disposicion.jpg)
